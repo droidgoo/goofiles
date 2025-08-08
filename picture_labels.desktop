@@ -1,0 +1,37 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=KonqPopupMenu/Plugin
+MimeType=image/*;inode/directory;
+Icon=folder-pictures-symbolic
+Actions=1setArg1;2diff;3diffsudo;
+# 4selected;5selectedsudo;_SEPARATOR_;
+X-KDE-StartupNotify=false
+X-KDE-Submenu=Label Pictures
+X-KDE-Priority=TopLevel
+
+
+[Desktop Action 1setArg1]
+Icon=folder-pictures-symbolic
+Exec=$HOME/.local/share/kservices5/PictureLabels/picture-labels.sh %F/*;
+Name=Folder
+
+[Desktop Action 2diff]
+Icon=add-subtitle.svg
+Exec=$HOME/.local/share/kservices5/PictureLabels/picture-labels.sh %f;
+Name=File
+
+[Desktop Action 3diffsudo]
+Icon=configure.svg
+Exec=$HOME/.local/share/kservices5/PictureLabels/settings.sh;
+Name=Settings
+
+[Desktop Action 4selected]
+Icon=page-2sides
+Exec=;
+Name=action 4
+
+[Desktop Action 5selectedsudo]
+Icon=$HOME/.local/share/kio/servicemenus/page-2sides-root.svg
+# Exec=sudo meld %U; rm /tmp/meld-menu-arg1;
+Exec=;
+Name=action 5
