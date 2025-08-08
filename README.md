@@ -1,4 +1,6 @@
-### Picture Labels Service Menu
+# Picture Labels Service Menu
+
+------
 
 This package adds a context menu to the Plasma desktop for applying labels to existing image files.
 
@@ -22,11 +24,38 @@ The Settings script provides access to more control over the label details such 
 
 
 
-The scripts require only common linux command line packages such as 
+
+
+## Requirements
+
+------
+
+The scripts require only common linux command line packages such as:
 
   * kdialog
   * sed
   * awk
   * imagemagick 
 
-Imagemagick is widely available and often installed by default on many distros. Both legacy IM-6 as well as IM-7 versions are supported.
+Imagemagick is widely available and often installed by default on many distros. Both legacy IM-6 as well as IM-7 versions are supported. Also supports the flatpak version.
+
+
+
+## Installation
+
+------
+
+#### Dolphin
+
+Settings >  Configure Dolphin ... > Context Menu > Download New Services...
+
+Search for Picture Label and use the install button 
+
+Servicemenu should appear in the context menu when right clicking on a folder or image file.
+
+#### Manual
+
+Download the package and run the `install.sh` script. Run `untintall.sh` to remove the service.
+
+May need to check the Dolphin context menu settings to enable [x] the menu in settings.
+
